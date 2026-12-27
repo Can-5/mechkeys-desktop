@@ -7,6 +7,15 @@
 - On-screen keyboard in full, TKL, 75%, 65% and 60% layouts
 - No telemetry, no network access, no record of what you type
 
+## Install
+
+Download a package from [Releases](https://github.com/Can-5/mechkeys-desktop/releases), then:
+
+```sh
+sudo dnf install ./mechkeys-desktop-*.rpm    # Fedora
+sudo apt install ./mechkeys-desktop_*.deb    # Debian
+```
+
 ## Build
 
 Needs Rust, Node.js with pnpm, `tauri-cli` 2, and:
@@ -36,3 +45,7 @@ program you run.
 Settings are in `~/.config/mechkeys-desktop/settings.toml`.
 
 See also [architecture](docs/ARCHITECTURE.md) and [roadmap](docs/ROADMAP.md).
+
+## License
+
+[MIT](LICENSE)
