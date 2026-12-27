@@ -1,0 +1,22 @@
+[package]
+name = "mechkeys-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Audio engine, keyboard input and settings for MechKeys. No UI dependencies."
+
+[dependencies]
+cpal = { version = "0.18", features = ["pulseaudio", "realtime-dbus"] }
+rtrb = "0.4"
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+log = "0.4"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+evdev = "0.13"
+rustix = { version = "1", features = ["event", "fs", "pipe"] }
+x11rb = { version = "0.14", features = ["xinput"] }
+
+[dev-dependencies]
+tempfile = "3"
+x11rb = { version = "0.14", features = ["xinput", "xtest"] }

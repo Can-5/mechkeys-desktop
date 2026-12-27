@@ -1,0 +1,21 @@
+[package]
+name = "mechkeys-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Mechanical keyboard sounds for any keyboard"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+mechkeys-core = { path = "../crates/mechkeys-core" }
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+log = "0.4"
+env_logger = { version = "0.11", default-features = false }
+
+[dev-dependencies]
+tempfile = "3"

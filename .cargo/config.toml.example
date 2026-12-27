@@ -1,0 +1,4 @@
+# Only needed when the ALSA development package is not installed system-wide.
+# Copy to `.cargo/config.toml` and point it at an unpacked alsa-lib-devel.
+[env]
+PKG_CONFIG_PATH = "/path/to/alsa/usr/lib64/pkgconfig"
